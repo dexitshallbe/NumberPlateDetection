@@ -39,6 +39,8 @@ DatabaseManager (SQLite, IST timestamps)  -- persists the result
 
 ## Setup
 
+Create a virtual environment in the project root folder and install the requirements by running:
+
 ```bash
 pip install -r requirements.txt
 ```
