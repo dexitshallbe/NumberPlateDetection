@@ -1,0 +1,11 @@
+# ==========================================================
+# Requirements for Indian ANPR (Automatic Number Plate
+# Recognition) Pipeline
+# ==========================================================
+ultralytics>=8.3.0        # YOLO26s (pretrained + custom my_model.pt)
+opencv-python>=4.9.0      # Video I/O, image processing
+easyocr>=1.7.1            # OCR engine for plate text extraction
+filterpy>=1.4.5           # Kalman filter used by SORT tracker
+scipy>=1.12.0             # Hungarian algorithm (linear_sum_assignment) for SORT
+numpy>=1.26.0
+pytz>=2024.1              # Indian Standard Time (IST) handling
